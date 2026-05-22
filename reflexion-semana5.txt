@@ -1,0 +1,20 @@
+Reflexión — Semana 5
+
+Las APIs son una herramienta poderosa para que las comunidades puedan compartir
+información de forma ordenada y accesible. En lugar de depender de grupos de
+WhatsApp o llamadas telefónicas, una API permite centralizar los reportes y
+alertas en un sistema que cualquier aplicación puede consultar o alimentar.
+
+Por ejemplo, una comunidad podría tener una API donde los vecinos envíen
+reportes de problemas como daños en las vías, cortes de agua o situaciones
+de inseguridad. Esos datos quedarían registrados con fecha, autor y descripción,
+lo que facilita que los líderes comunitarios hagan seguimiento y prioricen.
+
+Además, al ser una interfaz estándar, diferentes aplicaciones pueden conectarse
+a esa misma API: una app móvil, un mapa web, un panel de administración. Esto
+multiplica el impacto porque no se necesita construir todo desde cero cada vez.
+
+Finalmente, tener una API propia le da autonomía digital a la comunidad. No
+dependen de plataformas externas que pueden cambiar sus condiciones o desaparecer.
+La información es suya, está donde ellos la quieren y funciona como ellos lo
+necesitan. Eso es soberanía tecnológica aplicada a lo cotidiano.

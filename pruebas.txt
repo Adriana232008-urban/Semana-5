@@ -1,0 +1,19 @@
+Pruebas de rutas — servidor Express semana 5
+
+Ruta 1: http://localhost:3000
+Al visitar esta dirección el servidor responde con el texto: "Servidor activo".
+Es la ruta principal o raíz del servidor. Sirve para confirmar que el servidor
+está encendido y funcionando correctamente.
+
+Ruta 2: http://localhost:3000/saludo
+Al visitar esta dirección el servidor responde con el texto: "Hola comunidad".
+Es una ruta fija que siempre devuelve el mismo saludo sin importar quién la visite.
+
+Ruta 3: http://localhost:3000/mensaje/juan
+Al visitar esta dirección el servidor responde con el texto: "Hola juan".
+Esta ruta usa un parámetro dinámico llamado :nombre. Eso significa que la última
+parte de la URL puede cambiar. Por ejemplo:
+  - /mensaje/maria   → responde "Hola maria"
+  - /mensaje/carlos  → responde "Hola carlos"
+  - /mensaje/juan    → responde "Hola juan"
+El servidor lee ese valor con req.params.nombre y lo incluye en la respuesta.
